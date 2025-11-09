@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sri Eshwar College Admission Chatbot</title>
+  <style>
+    body { font-family: Arial; background: #f4f4f4; padding: 30px; }
+    .chat-box { width: 500px; margin: auto; background: #fff; border-radius: 10px; padding: 20px; }
+    .msg { margin: 10px 0; }
+    .user { color: blue; }
+    .bot { color: green; }
+    input { width: 80%; padding: 10px; }
+    button { padding: 10px; background: #007bff; color: white; border: none; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="chat-box">
+    <h2>💬 ASK BUDDY</h2>
+    <div id="chat"></div>
+    <input type="text" id="message" placeholder="Ask me about admissions...">
+    <button onclick="send()">Send</button>
+  </div>
+
+  <script>
+    async function send() {
+      let msg = document.getElementById("message").value;
+      let chatBox = document.getElementById("chat");
+      chatBox.innerHTML += `<div class='msg user'>You: ${msg}</div>`;
+      document.getElementById("message").value = "";
+
+      let response = await fetch("/get", {
+        method: "POST",
+        headers: {"Content-Type": "application/x-www-form-urlencoded"},
+        body: "message=" + encodeURIComponent(msg)
+      });
+      let data = await response.json();
+      chatBox.innerHTML += `<div class='msg bot'>Bot: ${data.reply}</div>`;
+    }
+  </script>
+</body>
+</html>

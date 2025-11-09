@@ -1,0 +1,110 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "is anyone there"],
+      "responses": ["Hello! 👋 Welcome to SECE (Sri Eshwar College of Engineering). How can I assist you today?"]
+    },
+    {
+      "tag": "about_college",
+      "patterns": ["about college", "tell me about sece", "what is sece", "who founded sece", "about sri eshwar college"],
+      "responses": [
+        "Sri Eshwar College of Engineering (SECE) is an autonomous institution established in 2008 and located in Coimbatore. SECE is known for excellence in engineering education, innovation, and 100% placement success."
+      ]
+    },
+    {
+      "tag": "admission_process",
+      "patterns": ["how to apply", "admission process", "how can I get admission", "admission procedure", "apply for admission"],
+      "responses": [
+        "Admissions at SECE are based on TNEA counseling conducted by Anna University. You can apply through the Tamil Nadu Engineering Admissions portal and select SECE as your preferred choice."
+      ]
+    },
+    {
+      "tag": "eligibility",
+      "patterns": ["eligibility criteria", "minimum marks required", "who can apply", "eligibility for admission"],
+      "responses": [
+        "For B.E/B.Tech programs, students must have passed 10+2 with Physics, Chemistry, and Mathematics, securing at least 45% (40% for reserved categories) as per Anna University norms."
+      ]
+    },
+    {
+      "tag": "courses_offered",
+      "patterns": ["courses offered", "branches", "departments", "what are the available programs", "engineering courses"],
+      "responses": [
+        "SECE offers undergraduate programs in CSE, ECE, EEE, Mechanical, AI & Data Science, and postgraduate programs like MBA. The college also focuses on emerging technologies like IoT, AI, and Robotics."
+      ]
+    },
+    {
+      "tag": "placement",
+      "patterns": ["placement", "placements", "companies visiting", "placement record", "highest package"],
+      "responses": [
+        "SECE has an excellent placement record with over 220+ companies visiting every year. Top recruiters include TCS, Infosys, Zoho, Bosch, Amazon, and Deloitte. The highest package in 2024 was 22 LPA!"
+      ]
+    },
+    {
+      "tag": "hostel_facilities",
+      "patterns": ["hostel", "accommodation", "is hostel available", "hostel facilities", "stay options"],
+      "responses": [
+        "Yes! SECE provides separate hostels for boys and girls with hygienic food, Wi-Fi, gym, and 24x7 medical facilities. Hostel rooms are well-furnished and secure."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": ["library", "books", "digital library", "study resources"],
+      "responses": [
+        "The central library at SECE is fully air-conditioned with 30,000+ books, 100+ journals, and a digital library with access to IEEE, Springer, and NPTEL resources."
+      ]
+    },
+    {
+      "tag": "transport",
+      "patterns": ["transport", "college bus", "bus facility", "transportation"],
+      "responses": [
+        "SECE provides bus facilities to various parts of Coimbatore and nearby towns, ensuring safe and comfortable travel for students."
+      ]
+    },
+    {
+      "tag": "events",
+      "patterns": ["symposium", "tech fest", "events", "college functions", "fests"],
+      "responses": [
+        "SECE hosts exciting events such as Eshwar TechFest, Ignite, Department Symposiums, and cultural fests that encourage innovation, creativity, and student participation."
+      ]
+    },
+    {
+      "tag": "faculty",
+      "patterns": ["faculty", "teachers", "professors", "staff"],
+      "responses": [
+        "SECE has highly qualified and experienced faculty members, many of whom are doctorates and industry experts dedicated to student success and mentorship."
+      ]
+    },
+    {
+      "tag": "vision_mission",
+      "patterns": ["vision", "mission", "college vision", "college mission"],
+      "responses": [
+        "Vision: To be a centre of excellence in engineering education and research, producing globally competent and socially responsible engineers.\nMission: To provide quality technical education and promote innovation and entrepreneurship."
+      ]
+    },
+    {
+      "tag": "infrastructure",
+      "patterns": ["infrastructure", "labs", "campus facilities", "college campus", "smart classrooms"],
+      "responses": [
+        "SECE campus is equipped with modern infrastructure including smart classrooms, high-tech laboratories, innovation hubs, incubation centers, and sports facilities — providing a perfect learning environment."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["contact", "address", "phone number", "email", "reach college"],
+      "responses": [
+        "📍 Address: Sri Eshwar College of Engineering (SECE), Kinathukadavu, Coimbatore - 641202\n📞 Phone: 0422-297-7000\n🌐 Website: https://www.sece.ac.in\n✉️ Email: info@sece.ac.in"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thank you", "thanks", "thanks bot", "thank you chatbot"],
+      "responses": ["You're welcome! 😊 Happy to help. Do you have any other questions about SECE admissions?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "exit"],
+      "responses": ["Goodbye! 👋 Have a great day and best of luck with your admission at SECE!"]
+    }
+  ]
+}
